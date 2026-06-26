@@ -1,0 +1,10 @@
+C:\Users\Админ\source\repos\calcold\calcold\obj\Debug\calcold.csproj.AssemblyReference.cache
+C:\Users\Админ\source\repos\calcold\calcold\obj\Debug\calcold.Form1.resources
+C:\Users\Админ\source\repos\calcold\calcold\obj\Debug\calcold.Properties.Resources.resources
+C:\Users\Админ\source\repos\calcold\calcold\obj\Debug\calcold.csproj.GenerateResource.cache
+C:\Users\Админ\source\repos\calcold\calcold\obj\Debug\calcold.csproj.CoreCompileInputs.cache
+C:\Users\Админ\source\repos\calcold\calcold\bin\Debug\calcold.exe.config
+C:\Users\Админ\source\repos\calcold\calcold\bin\Debug\calcold.exe
+C:\Users\Админ\source\repos\calcold\calcold\bin\Debug\calcold.pdb
+C:\Users\Админ\source\repos\calcold\calcold\obj\Debug\calcold.exe
+C:\Users\Админ\source\repos\calcold\calcold\obj\Debug\calcold.pdb

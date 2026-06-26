@@ -1,0 +1,10 @@
+C:\Users\Админ\source\repos\helloname1\helloname1\obj\Debug\helloname1.csproj.AssemblyReference.cache
+C:\Users\Админ\source\repos\helloname1\helloname1\obj\Debug\helloname1.Properties.Resources.resources
+C:\Users\Админ\source\repos\helloname1\helloname1\obj\Debug\helloname1.csproj.GenerateResource.cache
+C:\Users\Админ\source\repos\helloname1\helloname1\obj\Debug\helloname1.csproj.CoreCompileInputs.cache
+C:\Users\Админ\source\repos\helloname1\helloname1\obj\Debug\helloname1.Form1.resources
+C:\Users\Админ\source\repos\helloname1\helloname1\bin\Debug\helloname1.exe.config
+C:\Users\Админ\source\repos\helloname1\helloname1\bin\Debug\helloname1.exe
+C:\Users\Админ\source\repos\helloname1\helloname1\bin\Debug\helloname1.pdb
+C:\Users\Админ\source\repos\helloname1\helloname1\obj\Debug\helloname1.exe
+C:\Users\Админ\source\repos\helloname1\helloname1\obj\Debug\helloname1.pdb
